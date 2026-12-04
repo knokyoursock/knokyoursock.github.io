@@ -150,16 +150,16 @@ footer a{color:var(--signal-blue)}
       <a href="#speed">Performance</a>
       <a href="#launch">Launching</a>
       <a href="#start">Get started</a>
-      <a class="keep" href="https://github.com/CraftGamer9651/blocklight">GitHub</a>
+      <a class="keep" href="https://github.com/knokyoursock/blocklight">GitHub</a>
     </div>
   </nav>
 
   <header class="hero" id="top">
     <div>
-      <h1>Modded Minecraft, without the setup grind.</h1>
-      <p class="lede">Blocklight is a desktop launcher for people who play with mods. Paste a Modrinth or CurseForge link, and it checks compatibility, pulls in dependencies, and launches your instance. Import a modpack, add a one-click performance pack, and get into the game quickly.</p>
+      <h1>Modded Minecraft without the setup grind.</h1>
+      <p class="lede">Blocklight is a launcher for people who play with mods. Paste a Modrinth or CurseForge link, and it checks compatibility, adds dependencies, and launches with your mods. Import a modpack, add a one-click performance pack, and get into the game quickly.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/CraftGamer9651/blocklight">View on GitHub</a>
+        <a class="btn btn-primary" href="https://github.com/knokyoursock/blocklight">View on GitHub</a>
         <a class="btn btn-secondary" href="#start">Build it yourself</a>
       </div>
       <p class="stackline">Built with Tauri v2, Rust, React and TypeScript.</p>
@@ -206,16 +206,15 @@ footer a{color:var(--signal-blue)}
 
 <section id="features">
   <div class="wrap">
-    <h2>Everything between a link and the main menu.</h2>
-    <p class="lead">The parts of a launcher you use every session, in one quiet window.</p>
+    <h2>Features</h2>
     <div class="tiles">
       <div class="ftile notched"><div>
         <h3>Link import</h3>
-        <p>Paste, drag in, or clipboard-paste a Modrinth or CurseForge link. Blocklight works out the platform, content type and version, checks it against your instance, resolves dependencies and installs it. Stable releases are chosen over betas and alphas.</p>
+        <p>Paste a Modrinth or CurseForge link. Blocklight works out the platform, content type and version, checks it against your instance, resolves dependencies and installs it.</p>
       </div></div>
       <div class="ftile notched"><div>
         <h3>One-click Performance Pack</h3>
-        <p>Boost FPS from the instance tile. Blocklight installs well-known optimization mods from Modrinth: Sodium (Embeddium on Forge), Lithium, FerriteCore, ModernFix, ImmediatelyFast and Entity Culling. A mod with no build for your version is skipped and the rest still install.</p>
+        <p>Boost FPS from the click of a button. Blocklight installs well-known optimization mods from Modrinth: Sodium (Embeddium on Forge), Lithium, FerriteCore, ModernFix, ImmediatelyFast and Entity Culling. If a mod has no build for your version, it's skipped, and the rest still install.</p>
       </div></div>
       <div class="ftile notched"><div>
         <h3>Modpack import and export</h3>
@@ -223,19 +222,11 @@ footer a{color:var(--signal-blue)}
       </div></div>
       <div class="ftile notched"><div>
         <h3>Instances</h3>
-        <p>Keep each pack or version in its own instance. Pick the Minecraft version, loader build and Java version from dropdowns, and set custom JVM arguments per instance.</p>
+        <p>Keep each pack or version in its own instance. Pick the Minecraft version, mod loader, and Java version.</p>
       </div></div>
       <div class="ftile notched"><div>
         <h3>Installed content</h3>
-        <p>See what is installed on the Mods, Resource Packs and Shaders tabs, remove items, open the folder, or add your own .jar and .zip files that aren't on Modrinth.</p>
-      </div></div>
-      <div class="ftile notched"><div>
-        <h3>Offline mode</h3>
-        <p>Blocklight notices when you lose your connection and keeps working. Manage content and launch with a local profile, no Microsoft account required.</p>
-      </div></div>
-      <div class="ftile notched"><div>
-        <h3>Microsoft sign-in</h3>
-        <p>Device-code login through Xbox and Minecraft Services, with a real ownership check. Accounts without Minecraft are refused.</p>
+        <p>See what's installed in the Mods, Resource Packs and Shaders tabs, remove items, open the folder, or add your own .jar and .zip files that aren't on Modrinth.</p>
       </div></div>
       <div class="ftile notched"><div>
         <h3>Skins</h3>
@@ -249,6 +240,7 @@ footer a{color:var(--signal-blue)}
   </div>
 </section>
 
+<!--
 <section id="speed">
   <div class="wrap">
     <h2>Built to start fast and run smooth.</h2>
@@ -275,20 +267,23 @@ footer a{color:var(--signal-blue)}
     </ol>
   </div>
 </section>
+-->
 
 <section id="start">
   <div class="wrap split">
     <div>
-      <h2>Build it from source.</h2>
-      <p class="lead" style="margin-bottom:0">Blocklight is open source. You need Node.js 18 or newer, stable Rust, and the Tauri v2 system dependencies for your OS.</p>
+      <h2>Build it from source</h2>
+      <p class="lead" style="margin-bottom:0">Blocklight is completley open source. You need Node.js 18 or newer, stable Rust, and the Tauri v2 system dependencies for your OS.</p>
     </div>
     <div class="panel">
       <h3>Run it locally</h3>
-<pre>git clone https://github.com/CraftGamer9651/blocklight
+<pre>git clone https://github.com/knokyoursock/blocklight
 cd blocklight
 npm install
 npm run tauri dev</pre>
-      <p class="note">CurseForge links need an API key, set with <code>BLOCKLIGHT_CURSEFORGE_API_KEY</code> or in Settings. Microsoft sign-in needs your own Azure client id in <code>BLOCKLIGHT_MSA_CLIENT_ID</code>. Modrinth works with no setup.</p>
+      <h3>Then compile it</h3>
+<pre>npm run tauri install</pre>
+      <!-- <p class="note">CurseForge links need an API key, set with <code>BLOCKLIGHT_CURSEFORGE_API_KEY</code> or in Settings. Microsoft sign-in needs your own Azure client id in <code>BLOCKLIGHT_MSA_CLIENT_ID</code>. Modrinth works with no setup.</p> -->
     </div>
   </div>
 </section>
@@ -297,7 +292,7 @@ npm run tauri dev</pre>
   <div class="wrap">
     <div class="row">
       <span>Blocklight by knokyoursock</span>
-      <span><a href="https://github.com/CraftGamer9651/blocklight">GitHub</a> &nbsp;&nbsp; <a href="https://craftgamer9651.github.io/">Website</a></span>
+      <span><a href="https://github.com/knokyoursock/blocklight">GitHub</a> &nbsp;&nbsp; <a href="https://knokyoursock.github.io/">Website</a></span>
     </div>
   </div>
 </footer>
